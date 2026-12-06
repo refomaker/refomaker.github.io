@@ -32,22 +32,29 @@ body{margin:0;background:#0d0d0d}
 .page{container-type:inline-size}
 .pill{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;box-sizing:border-box;background:linear-gradient(#531515,#360909);color:#f3e6cf;border-radius:999px;font:400 2.15cqw/1 "IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;box-shadow:0 .9cqw 1.1cqw rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10);transform:rotate(var(--r,0deg));transition:transform .18s,filter .18s}
 .pill:hover,.pill:focus-visible{transform:rotate(var(--r,0deg)) translateY(-.5cqw) scale(1.03);filter:brightness(1.25)}
+.desk{display:none;position:relative;max-width:var(--maxw,1920px);margin:0 auto;line-height:0}
+.desk img{display:block;width:100%;height:auto}
+.deskTop,.lower{position:relative}
+.lower{container-type:inline-size}
+@media (min-width:900px){.phone{display:none}.desk{display:block}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* add ?debug to the URL to see the clickable boxes */
 body.debug .hot{outline:2px solid #0ff;background:rgba(0,255,255,.18)}
 </style>
 </head>
 <body>
-<main class="page">
-  <h1 class="sr">Refal Abdullsalam — Interior Design, Graphic Design &amp; UX/UI</h1>
+<div class="sr">
+<h1 class="sr">Refal Abdullsalam — Interior Design, Graphic Design &amp; UX/UI</h1>
   <div class="sr">
     <p>I am a multidisciplinary designer and technology enthusiast working at the intersection of creativity, computation, and human experience. I enjoy translating abstract ideas into tangible experiences, whether through thoughtfully designed environments, digital products, game development, or emerging technologies.</p>
     <p>Education: Bachelor of Interior Design &amp; Architecture, 2024–2028, GPA 3.89/4.00, currently enrolled at Umm Al-Qura University.</p>
     <p>Skills: technical drafting, landscape, graphic design, spatial and 3D design, game development, interactive media, physical computing, software development.</p>
     <h2>Interior design</h2><h2>UX/UI design</h2><p>Nocturne delivery app, Ambient smart home app.</p><h2>Graphic design</h2><p>Caudalie Sun Care digital campaign, Yūgen Cha Japanese green tea branding.</p>
   </div>
-    <img src="img/m01.webp" width="860" height="1800" alt="Refal Abdullsalam portfolio 2026">
-    <img src="img/m02.webp" width="860" height="1800" alt="">
+</div>
+<main class="page phone">
+    <img src="img/m01.webp" width="860" height="1800" alt="Refal Abdullsalam portfolio 2026" loading="lazy">
+    <img src="img/m02.webp" width="860" height="1800" alt="" loading="lazy">
     <img src="img/m03.webp" width="860" height="1800" alt="" loading="lazy">
     <img src="img/m04.webp" width="860" height="1800" alt="" loading="lazy">
     <img src="img/m05.webp" width="860" height="1800" alt="" loading="lazy">
@@ -75,6 +82,47 @@ body.debug .hot{outline:2px solid #0ff;background:rgba(0,255,255,.18)}
     <a class="pill" href="mailto:refal.aa.work@gmail.com" style="left:52.209%;top:98.027%;width:27.442%;height:0.185%;--r:-3.5deg">Email</a>
     <a class="pill" href="https://www.instagram.com/refocreates/" style="left:52.209%;top:98.563%;width:27.442%;height:0.185%;--r:4deg" target="_blank" rel="noopener">Instagram</a>
     <a class="pill" href="https://github.com/refomaker" style="left:52.209%;top:99.077%;width:27.442%;height:0.185%;--r:-3.5deg" target="_blank" rel="noopener">GitHub</a>
+</main>
+<main class="desk">
+  <div class="deskTop">
+    <img src="img/d01.webp" width="1920" height="1800" alt="Refal Abdullsalam portfolio 2026" loading="lazy">
+    <img src="img/d02.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d03.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d04.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d05.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d06.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d07.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d08.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d09.webp" width="1920" height="1800" alt="" loading="lazy">
+    <img src="img/d10.webp" width="1920" height="82" alt="" loading="lazy">
+    <span id="d-id-work" class="anchor" style="top:22.831%"></span>
+    <a class="hot" href="https://drive.google.com/uc?export=download&amp;id=1fhzvJl2wVdY02NhMlaAx76iJj0vPeTb8" aria-label="Download CV" style="left:45.833%;top:11.055%;width:17.778%;height:0.442%"></a>
+    <a class="hot" href="#d-id-work" aria-label="Scroll to work" style="left:74.028%;top:13.905%;width:21.389%;height:2.506%"></a>
+    <a class="hot" href="#d-id-work" aria-label="Interior design work" style="left:20.139%;top:16.493%;width:27.083%;height:2.137%"></a>
+    <a class="hot" href="#d-uxui-work" aria-label="UX/UI design work" style="left:52.778%;top:16.493%;width:27.083%;height:2.137%"></a>
+    <a class="hot" href="#d-gd-work" aria-label="Graphic design work" style="left:36.528%;top:19.326%;width:27.083%;height:2.162%"></a>
+  </div>
+  <div class="lower">
+    <img src="img/u01.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u02.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u03.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u04.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u05.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u06.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u07.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u08.webp" width="860" height="1800" alt="" loading="lazy">
+    <img src="img/u09.webp" width="860" height="783" alt="" loading="lazy">
+    <span id="d-uxui-work" class="anchor" style="top:0%"></span>
+    <span id="d-gd-work" class="anchor" style="top:25.851%"></span>
+    <a class="hot" href="https://www.linkedin.com/in/refal-abdullsalam-811a05397/" aria-label="LinkedIn" tabindex="-1" style="left:40.349%;top:95.633%;width:49.535%;height:0.724%" target="_blank" rel="noopener"></a>
+    <a class="hot" href="mailto:refal.aa.work@gmail.com" aria-label="Email" tabindex="-1" style="left:40.349%;top:96.489%;width:49.535%;height:0.724%"></a>
+    <a class="hot" href="https://www.instagram.com/refocreates/" aria-label="Instagram" tabindex="-1" style="left:40.349%;top:97.247%;width:49.535%;height:0.724%" target="_blank" rel="noopener"></a>
+    <a class="hot" href="https://github.com/refomaker" aria-label="GitHub" tabindex="-1" style="left:40.349%;top:98.070%;width:49.535%;height:0.724%" target="_blank" rel="noopener"></a>
+    <a class="pill" href="https://www.linkedin.com/in/refal-abdullsalam-811a05397/" style="left:52.209%;top:96.292%;width:27.442%;height:0.277%;--r:1deg" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="pill" href="mailto:refal.aa.work@gmail.com" style="left:52.209%;top:97.043%;width:27.442%;height:0.277%;--r:-3.5deg">Email</a>
+    <a class="pill" href="https://www.instagram.com/refocreates/" style="left:52.209%;top:97.846%;width:27.442%;height:0.277%;--r:4deg" target="_blank" rel="noopener">Instagram</a>
+    <a class="pill" href="https://github.com/refomaker" style="left:52.209%;top:98.617%;width:27.442%;height:0.277%;--r:-3.5deg" target="_blank" rel="noopener">GitHub</a>
+  </div>
 </main>
 <script>if(location.search.includes("debug"))document.body.classList.add("debug")</script>
 </body>
